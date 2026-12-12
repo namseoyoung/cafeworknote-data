@@ -10,7 +10,8 @@
     "name": "여백 로스터리",
     "area": "마포구",
     "address": "서울 마포구 · 주소 예시",
-    "tags": ["노트북", "케이크"]
+    "tags": ["노트북", "케이크"],
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/yeobaek.jpg"
   },
   {
     "id": 3,
