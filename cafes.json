@@ -1,28 +1,28 @@
 [
   {
     "id": 1,
-    "name": "온실 커피",
-    "area": "종로구",
-    "address": "서울 종로구 · 주소 예시"
+    "name": "구뜨몽떼",
+    "area": "서대문구",
+    "address": "서울특별시 서대문구 연희동"
   },
   {
     "id": 2,
-    "name": "여백 로스터리",
+    "name": "돌파운드",
     "area": "마포구",
-    "address": "서울 마포구 · 주소 예시",
+    "address": "서울특별시 마포구 공덕동",
     "tags": ["노트북", "케이크"],
     "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/yeobaek.jpg"
   },
   {
     "id": 3,
-    "name": "모퉁이 커피",
-    "area": "성동구",
-    "address": "서울 성동구 · 주소 예시"
+    "name": "토오베",
+    "area": "종로구",
+    "address": "서울특별시 종로구 인사동"
   },
   {
     "id": 4,
-    "name": "오후 정원",
-    "area": "용산구",
-    "address": "서울 용산구 · 주소 예시"
+    "name": "릴리 베이커리",
+    "area": "광진구",
+    "address": "서울특별시 광진구 화양동"
   }
 ]
