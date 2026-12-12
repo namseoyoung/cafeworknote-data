@@ -3,7 +3,9 @@
     "id": 1,
     "name": "구뜨몽떼",
     "area": "서대문구",
-    "address": "서울특별시 서대문구 연희동"
+    "address": "서울특별시 서대문구 연희동",
+    "tags": ["케이크"],
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/goutte-montee.webp"
   },
   
   {
@@ -12,76 +14,96 @@
     "area": "마포구",
     "address": "서울특별시 마포구 공덕동",
     "tags": ["노트북", "케이크"],
-    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/yeobaek.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/dol-pound.webp"
   },
   
   {
     "id": 3,
     "name": "토오베",
     "area": "종로구",
-    "address": "서울특별시 종로구 인사동"
+    "address": "서울특별시 종로구 인사동",
+    "tags": ["케이크"],
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/toove.webp"
   },
   
   {
     "id": 4,
     "name": "릴리 베이커리",
     "area": "광진구",
-    "address": "서울특별시 광진구 화양동"
+    "address": "서울특별시 광진구 화양동",
+    "tags": ["케이크"],
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/lily-bakery.webp"
   },
 
   {
     "id": 5,
     "name": "사루",
     "area": "중구",
-    "address": "서울특별시 중구 신당동"
+    "address": "서울특별시 중구 신당동",
+    "tags": ["강아지"],
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/saru.webp"
   },
 
   {
     "id": 6,
-    "name": "사루",
-    "area": "중구",
-    "address": "서울특별시 중구 신당동"
+    "name": "301h",
+    "area": "관악구",
+    "address": "서울특별시 관악구 신림동",
+    "tags": "tags": ["케이크"],
+    "imageUrl": "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/301h.webp"
   },
 
   {
     "id": 7,
     "name": "제일공간",
     "area": "관악구",
-    "address": "서울특별시 관악구 봉천동"
+    "address": "서울특별시 관악구 봉천동",
+    "tags": ["노트북", "심야"],
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/jeil-gonggan.webp"
   },
 
   {
     "id": 8,
     "name": "본지르르 연희",
     "area": "서대문구",
-    "address": "서울특별시 서대문구 연희동"
+    "address": "서울특별시 서대문구 연희동",
+    "tags": ["노트북", "케이크"],
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/bonjiruru-yeonhui.webp"
   },
 
   {
     "id": 9,
     "name": "더빈마켓",
     "area": "관악구",
-    "address": "서울특별시 관악구 신림동"
+    "address": "서울특별시 관악구 신림동",
+    "tags": ["노트북"], 
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/the-bean-market.webp"
   },
 
   {
     "id": 10,
     "name": "노버든",
     "area": "영등포구",
-    "address": "서울특별시 영등포구 당산동"
+    "address": "서울특별시 영등포구 당산동",
+    "tags": ["강아지", "심야"], 
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/no-burden.webp"
   },
 
   {
     "id": 11,
     "name": "로프트하우스",
     "area": "영등포구",
-    "address": "서울특별시 영등포구 문래동"
+    "address": "서울특별시 영등포구 문래동", 
+    "tags": ["노트북", "심야"], 
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/loft-house.webp"
   },
 
   {
     "id": 12,
     "name": "키오스크",
     "area": "마포구",
-    "address": "서울특별시 마포구 망원동"
+    "address": "서울특별시 마포구 망원동", 
+    "tags": ["케이크", "강아지"], 
+    "imageUrl": "https://raw.githubusercontent.com/namseoyoung/cafeworknote-data/main/images/kiosk.webp"
   }
 ]
